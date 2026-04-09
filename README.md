@@ -1,8 +1,9 @@
 # **<font style="color:rgb(6, 10, 38);">Qwen-Image中文手写文字设计LoRA</font>**
 ## **<font style="color:rgb(6, 10, 38);">模型简介</font>**
 <font style="color:rgb(6, 10, 38);">这是一个基于 </font>**<font style="color:rgb(6, 10, 38);">Qwen-Image-2512</font>**<font style="color:rgb(6, 10, 38);"> 底模微调的中文纯手写文字设计LoRA模型，专门用于生成具有手写风格的中文文字图像。</font>
+
 [![License](https://img.shields.io/badge/License-CreativeML%20Open%20RAIL--M-blue.svg)](LICENSE)
-[![Base Model](https://img.shields.io/badge/Base%20Model-Qwen--Image%20(20B)-orange.svg)](https://modelscope.cn/models/Qwen/Qwen-Image)
+[![Base Model](https://img.shields.io/badge/Base%20Model-Qwen--Image-2512-orange.svg)](https://modelscope.cn/models/Qwen/Qwen-Image)
 [![Version](https://img.shields.io/badge/Version-1.0.0-green.svg)]()
 
 ![](./assets/info.jpg)
